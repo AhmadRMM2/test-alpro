@@ -1,0 +1,34 @@
+User        : uyrweuirwer
+ID pelanggan: (49283489324)
+Item        : 250 Diamonds
+Total       : 50000
+Kode        : 197
+STATUS      : SUKSES
+-------------------------------------User        : radit
+ID pelanggan: (1323123123)
+Item        : 1000 Diamonds
+Total       : 150000
+Kode        : 936
+STATUS      : SUKSES
+-------------------------------------User        : juki
+ID pelanggan: (2213123123)
+Item        : 250 Diamonds
+Total       : Rp50000
+Kode        : 586
+STATUS      : SUKSES
+-------------------------------------
+User        : fhdsfhsd
+ID pelanggan: (2141241)
+Item        : 50 Diamonds
+Total       : Rp10000
+Kode        : 493
+STATUS      : SUKSES
+-------------------------------------
+User        : fhsdfhsdjfh
+ID pelanggan: (438423842)
+Item        : 50 Diamonds
+Total       : Rp10000
+Cara Bayar  : QRIS
+Kode        : 246
+STATUS      : SUKSES
+-------------------------------------
